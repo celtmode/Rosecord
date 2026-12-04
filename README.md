@@ -5,7 +5,7 @@
 **A beautiful, lightweight Discord client for Windows — built in C++ with GTK.**
 
 [![Discord](https://img.shields.io/discord/858156817711890443?color=5865F2&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/2anDQr96DZ)
-[![GitHub release](https://img.shields.io/github/v/release/aonpa/abbadon?style=for-the-badge&color=ff4d6d)](https://github.com/celtmode/Rosecord/releases/latest)
+[![GitHub release](https://img.shields.io/github/v/release/celtmode/Rosecord?style=for-the-badge&color=ff4d6d)](https://github.com/celtmode/Rosecord/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows)](https://github.com/aonpa/abbadon/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL--3.0-2ea043?style=for-the-badge)](LICENSE)
 
